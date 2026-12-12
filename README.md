@@ -115,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0228-summary-ranges](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0228-summary-ranges) |
+| [0303-range-sum-query-immutable](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0303-range-sum-query-immutable) |
 | [0463-island-perimeter](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0463-island-perimeter) |
 | [0500-keyboard-row](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0500-keyboard-row) |
 | [0506-relative-ranks](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0506-relative-ranks) |
@@ -288,6 +289,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0303-range-sum-query-immutable) |
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
 | [1732-find-the-highest-altitude](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/1732-find-the-highest-altitude) |
 | [2485-find-the-pivot-integer](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/2485-find-the-pivot-integer) |
@@ -348,6 +350,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0303-range-sum-query-immutable) |
 | [0933-number-of-recent-calls](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0933-number-of-recent-calls) |
 | [1603-design-parking-system](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/1603-design-parking-system) |
 ## Simulation
