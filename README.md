@@ -116,6 +116,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0228-summary-ranges](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0228-summary-ranges) |
 | [0303-range-sum-query-immutable](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0303-range-sum-query-immutable) |
+| [0414-third-maximum-number](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0414-third-maximum-number) |
 | [0463-island-perimeter](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0463-island-perimeter) |
 | [0500-keyboard-row](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0500-keyboard-row) |
 | [0506-relative-ranks](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0506-relative-ranks) |
@@ -306,6 +307,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 |  |
 | ------- |
+| [0414-third-maximum-number](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0414-third-maximum-number) |
 | [0506-relative-ranks](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0506-relative-ranks) |
 | [0645-set-mismatch](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/0645-set-mismatch) |
 | [1051-height-checker](https://github.com/Kashyap-Nirmal/LeetCode_Jun_22/tree/master/1051-height-checker) |
